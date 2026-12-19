@@ -128,6 +128,18 @@
     background:linear-gradient(to right,var(--ember) 0,rgba(232,80,30,.18) 18%,var(--edge) 45%,var(--edge) 100%);
   }
 
+  /* ---------- second plate and feature list ---------- */
+  .hero.second{margin-top:clamp(1rem,3vw,2rem);border-top:1px solid var(--edge);}
+  .hero.second::after{
+    background:
+      linear-gradient(to bottom,rgba(10,12,17,.35) 0,rgba(10,12,17,0) 18%,rgba(10,12,17,0) 60%,var(--ground) 96%),
+      linear-gradient(to right,var(--ground) 0,rgba(10,12,17,0) 14%,rgba(10,12,17,0) 86%,var(--ground) 100%);
+  }
+  .tagline{margin:0 0 .6rem;font-style:italic;color:var(--ink-dim);font-size:1.05em;}
+  .features{list-style:none;margin:1.75rem 0 2rem;padding:0;display:grid;gap:.85rem;}
+  .features li{padding-left:1.1rem;border-left:1px solid var(--edge);color:var(--ink-dim);}
+  .features b{font-weight:400;color:var(--ink);}
+
   /* ---------- divisions ---------- */
   .parentmark{
     display:block;width:clamp(146px,19vw,190px);height:auto;
@@ -212,6 +224,35 @@
     <p class="muted">Play the misplaced heir, play the antagonist, or play a third party watching history happen to other people.</p>
   </section>
 
+  <figure class="hero second">
+    <img src="grace_hero.jpg" width="1920" height="1080" loading="lazy"
+         alt="Grace stands on a blood-red battlefield under breaking storm clouds, sword lowered, a torn red sash streaming behind her, with broken banners and spears all around.">
+    <figcaption class="wrap">Divine Grace — key art</figcaption>
+  </figure>
+
+  <section class="wrap">
+    <p class="label">Mobile</p>
+    <h2>Divine Grace</h2>
+    <p class="tagline">A strategic card game of Houses, faith and fate.</p>
+    <p class="standfirst">In development · Releasing early 2027</p>
+
+    <p class="lead">Found as a newborn among the dead on a nameless battlefield, Grace was taken in by one of three great Houses: the radiant Haloed, the fierce Wolfsong, or the somber Choir. Which House raised her is your choice, and it shapes who she becomes, the cards she commands and the enemies who will want her dead.</p>
+
+    <hr class="emberrule">
+
+    <p>Divine Grace is a tactical card game played across three rounds. Commit your strongest cards or hold them back, read your opponent, and turn a battle with a single well-timed play. Arrows strike, claws tear, shields rise and storms sweep the rows. Every ability plays out on the board in front of you.</p>
+
+    <ul class="features">
+      <li><b>Three Houses, three paths.</b> Each with its own cards, champions and version of Grace.</li>
+      <li><b>A story told in painted panels.</b> Follow Grace from foundling to legend through an illustrated campaign.</li>
+      <li><b>Build your collection.</b> Earn cards from battle, temper them stronger, and fuse rare cards into new ones.</li>
+      <li><b>Seasonal events.</b> Limited-time cards and challenges, starting with Winter Wonderland.</li>
+      <li><b>Grace grows with you.</b> New gear and new abilities as she rises, each one a choice, never just a bigger number.</li>
+    </ul>
+
+    <p class="muted">In development at Runebreaker Studios. Online Covenants and player duels are planned for after launch.</p>
+  </section>
+
   <section class="wrap">
     <p class="label">The company</p>
     <img class="parentmark" src="logo-ascendant.png" width="260" height="209" alt="Ascendant Interactive">
@@ -220,7 +261,7 @@
         <img class="mark" src="mark-runebreaker.png" width="160" height="160" alt="">
         <div>
           <h3><span class="kind">Games</span>Runebreaker Studios</h3>
-          <p>Original role-playing games and world simulation. Currently building <i>Radiant: Years of Ash</i>.</p>
+          <p>Original role-playing games and world simulation. Currently building <i>Radiant: Years of Ash</i> and the mobile card game <i>Divine Grace</i>.</p>
         </div>
       </div>
       <div class="division">
@@ -237,8 +278,8 @@
     <p class="label">Contact</p>
     <dl class="contact">
       <div>
-        <dt>Business</dt>
-        <dd><a href="mailto:dev@ascendantinteractive.com">dev@ascendantinteractive.com</a></dd>
+        <dt>Contact</dt>
+        <dd><a href="mailto:support@runebreakerstudios.com">support@runebreakerstudios.com</a></dd>
       </div>
     </dl>
   </section>
